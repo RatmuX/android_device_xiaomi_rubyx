@@ -13,3 +13,14 @@ cc_library_shared {
     compile_multilib: "64",
     system_ext_specific: true,
 }
+
+cc_library_shared {
+    name: "libunwindstack_shim_rubyx",
+    srcs: ["libunwindstack_shim.cpp"],
+    shared_libs: [
+        "libbase",
+        "libunwindstack",
+    ],
+    compile_multilib: "64",
+    vendor: true,
+}
