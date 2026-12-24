@@ -268,14 +268,13 @@ PRODUCT_PACKAGES += \
     WifiResOverlayRuby
 
 DEVICE_PACKAGE_OVERLAYS += \
-    $(DEVICE_PATH)/overlay-lineage
+    $(DEVICE_PATH)/overlay-custom
 
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
 # Parts
 PRODUCT_PACKAGES += \
-    XiaomiParts \
-    LineageDialer
+    XiaomiParts
 
 # Permissions
 PRODUCT_COPY_FILES += \
