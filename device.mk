@@ -27,6 +27,10 @@ PRODUCT_PACKAGES += \
     snapuserd \
     snapuserd.recovery
 
+# Release config flags
+PRODUCT_RELEASE_CONFIG_MAPS += \
+    $(DEVICE_PATH)/configs/release/release_config_map.textproto
+
 # Project ID Quota
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 

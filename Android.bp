@@ -5,3 +5,14 @@
 
 soong_namespace {
 }
+
+aconfig_values {
+    name: "rubyx_camera_flag_values",
+    package: "com.android.internal.camera.flags",
+    srcs: ["configs/release/configure_streams_batch.textproto"],
+}
+
+aconfig_value_set {
+    name: "rubyx_camera_flags",
+    values: ["rubyx_camera_flag_values"],
+}
