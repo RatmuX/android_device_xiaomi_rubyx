@@ -36,5 +36,4 @@ on early-init && property:ro.boot.hwc=IN
 
 on boot && property:ro.boot.product.vendor.sku=nfc
     enable vendor.st_nfc_hal_service
-    enable vendor.secure_element
     enable vendor.mtk_secure_element_hal_service
