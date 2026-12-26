@@ -1,0 +1,10 @@
+//
+// SPDX-FileCopyrightText: 2026 RatmuX
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "NexusLauncherNoHintOverlay",
+    resource_dirs: ["res"],
+    product_specific: true,
+}

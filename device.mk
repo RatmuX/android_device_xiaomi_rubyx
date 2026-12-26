@@ -262,6 +262,7 @@ PRODUCT_PACKAGES += \
     FrameworksResOverlayRubyProPlus \
     FrameworksResOverlayRubyPro \
     NetworkStackResOverlayRuby \
+    NexusLauncherNoHintOverlay \
     SettingsProviderOverlayRubyPlus \
     SettingsProviderOverlayRubyProPlus \
     SettingsProviderOverlayRubyPro \

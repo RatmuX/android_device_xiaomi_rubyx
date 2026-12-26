@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 RatmuX
+    SPDX-License-Identifier: Apache-2.0
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.google.android.apps.nexuslauncher.overlay.nohint">
+
+    <application android:hasCode="false" />
+    <!-- Not static: disabled by default and toggled from the gesture navigation settings -->
+    <overlay android:targetPackage="com.google.android.apps.nexuslauncher"
+        android:priority="1" />
+</manifest>
