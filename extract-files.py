@@ -49,7 +49,16 @@ blob_fixups: blob_fixups_user_type = {
     'system_ext/lib64/libmtk_vt_service.so': blob_fixup()
         .add_needed('libgui_shim_rubyx.so'),
     'system_ext/lib64/libsource.so': blob_fixup()
-        .add_needed('libui_shim.so'),
+        .add_needed('libui_shim.so')
+        .add_needed('libsource_shim_rubyx.so')
+        .binary_regex_replace(
+            rb'_ZN7android10BufferItem([CD]1)Ev',
+            rb'_ZN7android10LegacyItem\1Ev',
+        )
+        .binary_regex_replace(
+            b'_ZN7android11BufferQueue17createBufferQueue',
+            b'_ZN7android11LegacyQueue17createBufferQueue',
+        ),
     'vendor/bin/mi_thermald': blob_fixup()
         .binary_regex_replace(b'%d/on', b'%d/..'),
     ('vendor/bin/hw/android.hardware.gnss-service.mediatek',

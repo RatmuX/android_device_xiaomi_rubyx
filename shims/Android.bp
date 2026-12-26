@@ -15,6 +15,19 @@ cc_library_shared {
 }
 
 cc_library_shared {
+    name: "libsource_shim_rubyx",
+    srcs: ["libsource_shim.cpp"],
+    shared_libs: [
+        "libbinder",
+        "libgui",
+        "libui",
+        "libutils",
+    ],
+    compile_multilib: "64",
+    system_ext_specific: true,
+}
+
+cc_library_shared {
     name: "libunwindstack_shim_rubyx",
     srcs: ["libunwindstack_shim.cpp"],
     shared_libs: [
