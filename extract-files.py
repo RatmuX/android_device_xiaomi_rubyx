@@ -65,9 +65,11 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so'): blob_fixup()
         .replace_needed('android.hardware.gnss-V1-ndk_platform.so', "android.hardware.gnss-V1-ndk.so"),
     
+    # Allocate the 0x120 bytes V1_1::utils::ComponentStore needs on Android 17.
     'vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b': blob_fixup()
         .add_needed('libstagefright_foundation-v33.so')
-        .replace_needed('libavservices_minijail_vendor.so', 'libavservices_minijail.so'),
+        .replace_needed('libavservices_minijail_vendor.so', 'libavservices_minijail.so')
+        .sig_replace('00 21 80 52', '00 24 80 52'),
     # Started from init.target.rc
     'vendor/etc/init/android.hardware.media.c2@1.2-mediatek.rc': blob_fixup()
         .regex_replace('    class hal\n', '    class hal\n    disabled\n'),
