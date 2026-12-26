@@ -489,6 +489,11 @@
          on the headphone/microphone jack. When false use the older uevent framework. -->
     <bool name="config_useDevInputEventForAudioJack">true</bool>
 
+    <!-- Safe headphone volume index. When music stream volume is below this index
+         the SPL on headphone output is compliant to EN 60950 requirements for portable music
+         players. Scaled from 10 of 15 to the 25 steps of ro.config.media_vol_steps. -->
+    <integer name="config_safe_media_volume_index">16</integer>
+
     <!-- Boolean indicating USSD over IMS is allowed.
      If it is not supported due to modem limitations, USSD send over the CS pipe instead.-->
     <bool name="config_allow_ussd_over_ims">true</bool>
