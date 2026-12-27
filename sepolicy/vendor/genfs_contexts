@@ -47,7 +47,10 @@ genfscon sysfs /devices/platform/pd_adapter/Charging_Adapter/pd_adapter         
 # Wakeup (https://lkml.org/lkml/2019/8/6/1275)
 genfscon sysfs /devices/platform/10026000.pwrap/10026000.pwrap:mt6359-pmic/mt6359-rtc/rtc/rtc0/alarmtimer.0.auto/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/10800000.adsp_core0/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/11013000.spi/spi_master/spi3/spi3.0/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11019000.spi5/spi_master/spi5/spi5.0/goodix_fp/goodix_fp/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/11281000.i2c11/i2c-11/11-0051/power_supply/cp_slave/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/11281000.i2c11/i2c-11/11-0051/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11281000.i2c11/i2c-11/11-0055/power_supply/bms/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11281000.i2c11/i2c-11/11-0066/power_supply/cp_slave/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11281000.i2c11/i2c-11/11-0075/power_supply/cp_slave/wakeup u:object_r:sysfs_wakeup:s0
@@ -57,6 +60,8 @@ genfscon sysfs /devices/platform/11d00000.i2c5/i2c-5/5-0034/mt6360-chg.2.auto/po
 genfscon sysfs /devices/platform/11d00000.i2c5/i2c-5/5-0034/mt6360_pmu_chg.2.auto/power_supply/bbc/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11d00000.i2c5/i2c-5/5-004e/tcpc/type_c_port0/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11d00000.i2c5/i2c-5/5-004e/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/11d01000.i2c7/i2c-7/7-0051/power_supply/cp_master/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/11d01000.i2c7/i2c-7/7-0051/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11d01000.i2c7/i2c-7/7-0064/power_supply/cp_master/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11d01000.i2c7/i2c-7/7-0066/power_supply/cp_master/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11e00000.i2c0/i2c-0/0-005a/wakeup u:object_r:sysfs_wakeup:s0
@@ -67,4 +72,6 @@ genfscon sysfs /devices/platform/19031000.vpu_core1/wakeup u:object_r:sysfs_wake
 genfscon sysfs /devices/platform/1a000000.camsys/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/1a000000.camisp_legacy/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/fingerprint/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/goodix_ts.0/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/usb0/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/touch/touch_dev/wakeup u:object_r:sysfs_wakeup:s0
