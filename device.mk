@@ -244,6 +244,8 @@ PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(DEVICE_PATH)/configs/seccomp,$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy) \
     $(call find-copy-subdir-files,*,$(DEVICE_PATH)/configs/media,$(TARGET_COPY_OUT_VENDOR)/etc)
 
+$(call soong_config_set_bool,stagefright,target_restore_surface_generation_after_reconnect,true)
+
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.st \
